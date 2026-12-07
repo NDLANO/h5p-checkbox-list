@@ -16,7 +16,8 @@ export default class CheckboxListApp extends H5P.EventDispatcher {
     super();
 
     Util.addMixins(
-      CheckboxListApp, [QuestionTypeContract, XAPI]
+      CheckboxListApp,
+      [QuestionTypeContract, XAPI]
     );
 
     // Sanitize parameters

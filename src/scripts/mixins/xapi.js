@@ -26,7 +26,8 @@ export default class XAPI {
 
     Util.extend(
       xAPIEvent.getVerifiedStatementValue(['object', 'definition']),
-      this.getXAPIDefinition());
+      this.getXAPIDefinition()
+    );
 
     if (verb === 'completed') {
       xAPIEvent.setScoredResult(

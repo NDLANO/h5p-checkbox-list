@@ -39,7 +39,8 @@ export default class CheckboxList {
     checkboxListGroup.classList.add('h5p-checkbox-list-checkbox-list-group');
     checkboxListGroup.setAttribute('role', 'group');
     checkboxListGroup.setAttribute(
-      'aria-label', this.params.checkboxGroupLabel
+      'aria-label',
+      this.params.checkboxGroupLabel
     );
 
     this.checkboxListList = document.createElement('ul');
